@@ -26,8 +26,8 @@
 ### GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=slvnvc&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=slvnvc&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slvnvc&theme=github_dark" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=slvnvc&theme=github_dark" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -35,5 +35,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=slvnvc&theme=github-compact&hide_border=true" alt="Contribution graph" />
+  <img src="https://ghchart.rshah.org/40c463/slvnvc" alt="Contribution graph" />
 </p>
