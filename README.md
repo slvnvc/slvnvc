@@ -1,7 +1,7 @@
 <h1 align="center">Silvana Villanueva</h1>
 <p align="center"><b>I connect software, data and AI to remove manual work.</b></p>
 
-<p align="center"><img src="assets/profile.svg" width="100%" alt="Contributions, ASCII portrait and stats" /></p>
+<p align="center"><img src="portrait-ascii.png" width="320" alt="ASCII portrait of Silvana" /></p>
 
 ### What I do
 
@@ -23,3 +23,17 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
+### GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slvnvc&theme=github_dark" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=slvnvc&theme=github_dark" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=slvnvc&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/40c463/slvnvc" alt="Contribution graph" />
+</p>
